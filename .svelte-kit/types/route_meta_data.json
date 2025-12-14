@@ -1,0 +1,12 @@
+{
+	"/": [],
+	"/dashboard": [
+		"src/routes/dashboard/+page.server.ts"
+	],
+	"/input": [
+		"src/routes/input/+page.server.ts"
+	],
+	"/output/[analysis_id]": [
+		"src/routes/output/[analysis_id]/+page.server.ts"
+	]
+}
